@@ -1,0 +1,10 @@
+opencv-python
+numpy
+pytesseract
+ultralytics
+torch
+torchvision
+scikit-learn
+matplotlib
+mediapipe
+pandas
